@@ -1,6 +1,6 @@
 # Vesile — Gizlilik Politikası
 
-**Son güncelleme:** 15 Ekim 2026
+**Son güncelleme:** 30 Aralık 2026
 **Uygulama:** Vesile — Mevlit Rehberi (`com.vesile.mevlid`)
 **İletişim:** destek@carboninteraktif.com
 
@@ -61,8 +61,8 @@ Konum izni **isteğe bağlıdır.**
 - İzin verirseniz konumunuz **yalnızca cihazınızın içinde**, namaz vakitlerini ve kıble
   açısını hesaplamak için kullanılır. Bu hesaplar `adhan` kütüphanesiyle çevrimdışı yapılır.
 - Konumunuz **hiçbir sunucuya gönderilmez**, kaydedilmez ve kimseyle paylaşılmaz.
-- İzin vermezseniz veya sonradan geri alırsanız uygulama çalışmaya devam eder; 81 il
-  arasından şehir seçersiniz.
+- İzin vermezseniz veya sonradan geri alırsanız uygulama çalışmaya devam eder;
+  listeden şehir seçersiniz.
 - Kıble ekranı, yönü göstermek için cihazın pusula/manyetometre sensörünü okur. Bu okuma
   da cihazdan dışarı çıkmaz.
 
